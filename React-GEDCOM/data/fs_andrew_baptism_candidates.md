@@ -35,9 +35,9 @@ Source file: [FS Andrew Decendants.ged](file:///C:/Users/COP%201/Documents/Githu
 | 11 | `@I1246@` | `P9WB-L9F` | Lera May Barber | Gen 5 | 3 FEB 1908 | 25 AUG 1968 | 60 | — |
 | 12 | `@I1361@` | `GWMB-PXB` | Harry A. Smith Williams | Gen 5 | 29 MAY 1910 | 8 AUG 1994 | 84 | — |
 | 13 | `@I1990@` | `GN9L-GTL` | Murray Lucas | Gen 5 | 6 OCT 1911 | 8 JAN 1991 | 79 | — |
-*******| 14 | `@I1244@` | `P94M-WL6` | Wendell Leroy Barber | Gen 5 | 6 SEP 1911 | 6 FEB 1982 | 70 | — |
+| 14 | `@I1244@` | `P94M-WL6` | Wendell Leroy Barber | Gen 5 | 6 SEP 1911 | 6 FEB 1982 | 70 | — |
 | 15 | `@I2375@` | `LTVS-DR3` | Gertrude Dress | Gen 5 | 5 JUN 1912 | 11 JUL 2000 | 88 | — |
-| 16 | `@I1385@` | `GQSJ-GQM` | Milford Foster Young | Gen 5 | 27 JUN 1912 | 26 FEB 1990 | 77 | — |
+*******| 16 | `@I1385@` | `GQSJ-GQM` | Milford Foster Young | Gen 5 | 27 JUN 1912 | 26 FEB 1990 | 77 | — |
 | 17 | `@I1414@` | `GB73-5JG` | William Akron Roub | Gen 5 | 1 DEC 1912 | 18 MAR 1988 | 75 | — |
 | 18 | `@I2086@` | `LRLC-J17` | Glenn Wilbur Lydic | Gen 5 | 8 OCT 1913 | 16 NOV 1958 | 45 | — |
 | 19 | `@I2684@` | `LB8B-N7K` | Lyle Faye Hills | Gen 5 | 20 DEC 1913 | 18 DEC 1997 | 83 | — |
